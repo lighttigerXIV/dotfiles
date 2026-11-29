@@ -73,6 +73,18 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true, repeating = true })
 
+-- External Monitor Brightness
+hl.bind(
+	"SHIFT + XF86MonBrightnessUp",
+	hl.dsp.exec_cmd("ddcutil --bus 5 --noverify --sleep-multiplier .1 setvcp 10 + 10"),
+	{ locked = true, repeating = true }
+)
+hl.bind(
+	"SHIFT + XF86MonBrightnessDown",
+	hl.dsp.exec_cmd("ddcutil --bus 5 --noverify --sleep-multiplier .1 setvcp 10 - 10"),
+	{ locked = true, repeating = true }
+)
+
 for i = 1, 10 do
 	local key = i % 10 -- workspace 10 maps to the 0 key
 	hl.bind("SUPER + " .. key, hl.dsp.focus({ workspace = i }))

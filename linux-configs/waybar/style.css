@@ -20,7 +20,7 @@ window#waybar {
 	background-size: contain;
 }
 
-#clock,
+/* #clock, */
 #tray,
 #battery,
 #network,
@@ -33,28 +33,30 @@ window#waybar {
 #custom-keyboard-layout,
 #custom-resources,
 #custom-notifications {
-	/* background-color: rgba(20,20,20, 0.95); */
-	padding: 4px;
+	margin: 4px;
+	background-color: #D8D8D8;
 	padding-left: 8px;
 	padding-right: 8px;
-	padding-top: 8px;
-	padding-bottom: 8px;
-	border-radius: 6px;
+	padding-top: 4px;
+	padding-bottom: 4px;
+	border-radius: 8px;
 	/* border: 1px solid #1F1F1F; */
 }
 
-#tray,
-#custom-notifications {
-	border-radius: 16px 6px 6px 16px
-}
+/**/
+/* #tray, */
+/* #custom-notifications { */
+/* 	border-radius: 16px 6px 6px 16px */
+/* } */
 
-#custom-waymedia {
-	border-radius: 6px 16px 16px 6px
-}
-
-#battery {
-	border-radius: 6px 16px 16px 6px
-}
+/**/
+/* #custom-waymedia { */
+/* 	border-radius: 6px 16px 16px 6px */
+/* } */
+/**/
+/* #battery { */
+/* 	border-radius: 6px 16px 16px 6px */
+/* } */
 
 #clock {
 	border-radius: 99px;

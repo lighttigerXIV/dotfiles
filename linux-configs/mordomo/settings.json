@@ -23,6 +23,11 @@
             "eula": "true",
             "starter": "oshawott",
             "[keyword]": "yp"
+        },
+        "emojis": {
+            "show_history": "true",
+            "skin_color": "default",
+            "[keyword]": "em"
         }
     },
     "searchKeyword": "s",
@@ -30,7 +35,7 @@
     "searchEngines": [
         {
             "id": 1,
-            "name": "DuckDuckGo (No AI)",
+            "name": "DuckDuckGo",
             "query": "https://duckduckgo.com/?q=%s",
             "keyword": "!d"
         },
@@ -67,5 +72,5 @@
         "onDanger": "#FFFFFF"
     },
     "hideFooter": false,
-    "drawBorder": true
+    "drawBorder": false
 }

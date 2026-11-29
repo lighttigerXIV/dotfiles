@@ -69,6 +69,8 @@ alias rebuild-initram="sudo mkinitcpio -P"
 
 alias fix-bluetooth="sudo systemctl restart bluetooth"
 
+alias nuvio="setsid -f flatpak run com.nuvio.media.desktop > /dev/null 2>&1"
+
 # ================================================================
 # Programs
 # ================================================================
