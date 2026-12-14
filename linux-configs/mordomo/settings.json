@@ -72,5 +72,5 @@
         "onDanger": "#FFFFFF"
     },
     "hideFooter": false,
-    "drawBorder": false
+    "drawBorder": true
 }

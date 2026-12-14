@@ -2,22 +2,27 @@ palette = "monocode_lynx"
 
 format = """
 $directory\
+$git_branch\
 $line_break\
 $line_break\
 $character\
 """
 
 [directory]
-format="[](fg:blue bg:none)[](fg:#f2f2f2 bg:blue)($style)[ $path]($style)[](fg:blue bg:none)"
-style = "bg:blue fg:#f2f2f2"
+format="[  ](fg:#ffffff bg:black)($style)[ $path$git_branch ]($style)"
+style = "fg:#ffffff bg:black"
 truncation_length = 3
 truncate_to_repo = false
 truncation_symbol = "../"
 
+[git_branch]
+symbol = ""
+format = "[ |   $branch ](fg:#ffffff bg:black)"
+
 
 [character]
-success_symbol = "[](green)"
-error_symbol = "[](red)"
+success_symbol = "[](black)"
+error_symbol = "[](red)"
 
 
 [package]

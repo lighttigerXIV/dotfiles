@@ -1,4 +1,5 @@
 #!/bin/bash
 
-flatpak run dev.vencord.Vesktop --start-minimized &
+discord --start-minimized &
 steam -silent &
+/home/lighttigerxiv/Projects/coding/web/kde-rounded-corners/tools/load.sh &
